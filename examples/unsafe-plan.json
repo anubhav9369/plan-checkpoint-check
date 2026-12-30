@@ -1,0 +1,1 @@
+{"checkpoint":{"every_n_steps":10,"ledger":false,"resume":"restart","store":"memory","versioned":false},"plan_id":"weekly-report","steps":[{"id":"fetch-data","irreversible":false},{"id":"send-report","irreversible":true}]}
